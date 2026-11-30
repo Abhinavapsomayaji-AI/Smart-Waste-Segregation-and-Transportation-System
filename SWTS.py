@@ -5,7 +5,7 @@ import random
 pygame.init()
 WIDTH, HEIGHT = 800, 600
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Smart Waste Segregation & Transport System (SWTS)")
+pygame.display.set_caption("Smart Waste Segregation System (SWTS)")
 
 
 FONT = pygame.font.SysFont("Arial", 16)
