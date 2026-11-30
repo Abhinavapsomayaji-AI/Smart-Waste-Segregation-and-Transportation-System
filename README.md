@@ -72,4 +72,6 @@ This just a basic representation and a fraction of the capability of this system
 **Detection and Separation of Mixed trash**</br>
 In a real world application of this the waste thrown always won't be of one particular type, in fact it is very rare to have waste of one particular type. For example, If the waste thrown is half-drunk coke which is liquid in a tin can which is solid. I want to add a mechanism that separate mixed trash. This can be done by using various filtering systems, a robotic hand, etc.  
 
+**The Transportation System**</br>
+
 
