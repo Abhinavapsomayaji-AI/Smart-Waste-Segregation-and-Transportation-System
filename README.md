@@ -69,9 +69,10 @@ This just a basic representation and a fraction of the capability of this system
 
 **Large Scale Implementation:** </br> Like I mentioned earlier, In current economy this the most feasible option. Although it doesn't look like it in the pygame, the large scale implemention is almost similar to this. We just need to add more capacity to this and more bins working simultaneously. 
 
-**Detection and Separation of Mixed trash**</br>
+**Detection and Separation of Mixed trash:** </br>
 In a real world application of this the waste thrown always won't be of one particular type, in fact it is very rare to have waste of one particular type. For example, If the waste thrown is half-drunk coke which is liquid in a tin can which is solid. I want to add a mechanism that separate mixed trash. This can be done by using various filtering systems, a robotic hand, etc.  
 
-**The Transportation System**</br>
+**The Transportation System:**  </br>
+The next phase of this system is this. This is most probably even after this system is well established in small scale so it has a very long way ahead to completely implement this in everyday usage of SWTS. Transportation system is basically a completely sepate underground pipleline system where all the trash will get automatically get transported to the recycle centres or waste sorting centres without any use of vechile or road transport.
 
 
