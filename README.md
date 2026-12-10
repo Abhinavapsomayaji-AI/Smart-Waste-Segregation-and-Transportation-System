@@ -78,7 +78,7 @@ The next phase of this system is this. This is most probably even after this sys
 ## How to run🏃:
 
    ```bash
-   git clone [https://github.com/Abhinavapsomayaji-AI/Smart-Waste-Segregation-and-Transportation-System.git](https://github.com/Abhinavapsomayaji-AI/Smart-Waste-Segregation-and-Transportation-System.git)
+   git clone https://github.com/Abhinavapsomayaji-AI/Smart-Waste-Segregation-and-Transportation-System.git
    cd Smart-Waste-Segregation-and-Transportation-System
    pip install pygame
    python SWTS.py
