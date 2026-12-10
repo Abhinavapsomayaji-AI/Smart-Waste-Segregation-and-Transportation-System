@@ -75,4 +75,13 @@ In a real world application of this the waste thrown always won't be of one part
 **The Transportation System:**  </br>
 The next phase of this system is this. This is most probably even after this system is well established in small scale so it has a very long way ahead to completely implement this in everyday usage of SWTS. Transportation system is basically a completely separate underground pipeline system where all the trash will get automatically get transported to the recycle centres or waste sorting centres without any use of vehicle or road transport.
 
+## How to run🏃:
+
+   ```bash
+   git clone [https://github.com/Abhinavapsomayaji-AI/Smart-Waste-Segregation-and-Transportation-System.git](https://github.com/Abhinavapsomayaji-AI/Smart-Waste-Segregation-and-Transportation-System.git)
+   cd Smart-Waste-Segregation-and-Transportation-System
+   pip install pygame
+   python SWTS.py
+
+
 
